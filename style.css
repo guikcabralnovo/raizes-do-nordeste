@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #FFFDF7;
+    color: #333;
+}
+
+header {
+    background-color: #2E7D32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+main {
+    text-align: center;
+    padding: 30px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: #2E7D32;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #256628;
+}
+
+#cardapio,
+#pedido {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+#cardapio h2,
+#pedido h2 {
+    text-align: center;
+    color: #2E7D32;
+}
+
+#cardapio > div {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+#pedido {
+    margin-bottom: 50px;
+}
+
+#listaPedido {
+    padding-left: 25px;
+}
+
+#listaPedido li {
+    margin: 8px 0;
+}
+
+#historico {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+#historico h2 {
+    text-align: center;
+    color: #2E7D32;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        padding: 20px 10px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu button {
+        width: 90%;
+    }
+
+    #cardapio,
+    #pedido,
+    #historico {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    #cardapio button {
+        width: 100%;
+    }
+
+    #pedido li {
+        margin-bottom: 15px;
+    }
+}
+#confirmacao {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 50px 25px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#confirmacao h2 {
+    color: #2E7D32;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+#confirmacao p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.pedido-historico {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+@media (max-width: 600px) {
+
+    #confirmacao {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 35px 20px;
+    }
+}

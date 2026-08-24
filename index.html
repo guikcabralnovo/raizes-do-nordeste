@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raízes do Nordeste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌵 Raízes do Nordeste</h1>
+        <p>Sabores do Nordeste na sua mesa</p>
+    </header>
+
+    <main>
+        <h2>Bem-vindo!</h2>
+
+        <p>Escolha uma opção:</p>
+
+        <div class="menu">
+            <button onclick="abrirCardapio()">🍽️ Ver Cardápio</button>
+            <button onclick="mostrarPedidos()">📦 Meus Pedidos</button>
+        </div>
+    </main>
+
+    <section id="cardapio" style="display: none;">
+
+        <h2>🍽️ Cardápio</h2>
+
+        <div>
+            <h3>🫓 Tapioca de Frango</h3>
+            <p>Tapioca recheada com frango temperado.</p>
+            <p><strong>R$ 18,00</strong></p>
+            <button onclick="adicionarPedido('Tapioca de Frango', 18)">
+                Adicionar ao pedido
+            </button>
+        </div>
+
+        <div>
+            <h3>🌽 Cuscuz Recheado</h3>
+            <p>Cuscuz nordestino com recheio especial.</p>
+            <p><strong>R$ 16,00</strong></p>
+            <button onclick="adicionarPedido('Cuscuz Recheado', 16)">
+                Adicionar ao pedido
+            </button>
+        </div>
+
+        <div>
+            <h3>🍰 Bolo de Macaxeira</h3>
+            <p>Bolo tradicional de macaxeira.</p>
+            <p><strong>R$ 10,00</strong></p>
+            <button onclick="adicionarPedido('Bolo de Macaxeira', 10)">
+                Adicionar ao pedido
+            </button>
+        </div>
+
+        <div>
+            <h3>☕ Café Nordestino</h3>
+            <p>Café preparado na hora.</p>
+            <p><strong>R$ 7,00</strong></p>
+            <button onclick="adicionarPedido('Café Nordestino', 7)">
+                Adicionar ao pedido
+            </button>
+        </div>
+
+    </section>
+
+    <section id="pedido" style="display: none;">
+
+        <h2>📦 Meu Pedido</h2>
+
+        <ul id="listaPedido"></ul>
+
+        <p id="totalPedido">
+            <strong>Total: R$ 0,00</strong>
+        </p>
+
+        <button onclick="finalizarPedido()">🟢 Finalizar Pedido</button>
+
+        <p id="mensagemPedido"></p>
+
+    </section>
+
+    <section id="confirmacao" style="display: none;">
+
+        <h2>✅ Pedido Confirmado!</h2>
+
+        <p>Seu pedido foi realizado com sucesso!</p>
+
+        <p>Obrigado por escolher a Raízes do Nordeste.</p>
+
+    </section>
+
+    <section id="historico" style="display: none;">
+
+        <h2>📋 Meus Pedidos</h2>
+
+        <div id="listaHistorico"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
